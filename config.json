@@ -1,0 +1,32 @@
+{
+  "model": {
+    "vocab_size":4796,
+    "encoders_layers":4,
+
+    "encoder":{
+      "key_size":256,
+      "query_size":256,
+      "value_size":256,
+      "num_hiddens":256,
+      "num_heads":8, 
+      "ffn_num_hiddens":1024, 
+      "dropout":0.1
+    },
+    "classifier":{
+      "dropout1":0.3,
+      "dropout2":0.2,
+      "classes_num_hiddens":512,
+      "num_classes":7
+    }
+
+  },
+
+  "training": {
+    "learning_rate": 0.0001,
+    "log_steps":100,
+    "batch_size": 32,
+    "epochs": 30,
+    "gpu":1
+  }
+
+}
